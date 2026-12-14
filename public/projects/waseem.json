@@ -1,0 +1,29 @@
+{
+  "id": "waseem",
+  "name": "Waseem Akram",
+  "source": "toms-app",
+  "title": "Waseem Akram | Full-stack Developer & SaaS Architect",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "duration": 4,
+  "scrollPositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "hire": {
+    "x": 1261.609375,
+    "y": 22,
+    "width": 118.390625,
+    "height": 51.59375
+  },
+  "href": "mailto:info@wazemtech.com",
+  "errors": []
+}

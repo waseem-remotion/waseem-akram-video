@@ -1,0 +1,9 @@
+const assert=require('node:assert/strict');const fs=require('node:fs');const ts=require('typescript');const Module=require('node:module');const path=require('node:path');
+const file=path.resolve('src/timing.ts');const compiled=ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;const m=new Module(file);m._compile(compiled,file);const {introWords,timing}=m.exports;
+const expected=[['LADIES',0,14],['&',15,20],['GENTLEMEN',21,38],['YOU',56,65],['ARE',66,71],['NOT',72,86],['READY',87,98],['FOR',99,104],['THIS',105,110]];
+assert.deepEqual(introWords.map(({text,from,to})=>[text,from,to]),expected);
+for(let frame=0;frame<=110;frame++){const actual=introWords.filter(w=>frame>=w.from&&frame<=w.to);const correct=expected.filter(([,from,to])=>frame>=from&&frame<=to);assert.deepEqual(actual.map(w=>w.text),correct.map(([text])=>text),`Wrong text at frame ${frame}`);assert(actual.length<=1);if(frame>=39&&frame<=55)assert.equal(actual.length,0);}
+assert.equal(timing.introEnd,111);assert.equal(timing.developmentStart,timing.searchStart+timing.hireClick+1);
+for(const device of ['desktop','tablet','mobile']){const data=JSON.parse(fs.readFileSync(`public/projects/vertora-opening-${device}.json`));assert.equal(data.bounds.viewport,data.bounds.scrollWidth,device+' overflows');assert.equal(data.errors.length,0);assert.equal(data.animationStartMs,0);assert(data.animationCount>=10);assert.equal(data.source,'html section/vertora-hero');}
+const steady=JSON.parse(fs.readFileSync('public/projects/waseem-stable.json'));assert(steady.stable);assert.deepEqual(steady.hire,steady.hoverHire);
+console.log('Passed: all 111 intro frames, 17-frame pause, click timing, same-site openings at 3 viewport sizes from 0ms and stable Hire Me geometry.');

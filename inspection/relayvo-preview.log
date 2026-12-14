@@ -1,0 +1,10 @@
+▲ Next.js 16.4.1 (Turbopack)
+- Local:         http://localhost:3415
+- Network:       http://192.168.100.14:3415
+✓ Ready in 2.3s
+✓ Running next.config.ts took 549ms
+
+ GET / 200 in 755ms (next.js: 245ms, application-code: 510ms)
+ GET / 200 in 230ms (next.js: 3ms, application-code: 227ms)
+ GET / 200 in 310ms (next.js: 3ms, application-code: 307ms)
+[browser] Image with src "https://res.cloudinary.com/dj4rfocct/image/upload/f_auto,q_auto,c_limit,w_3840/v1792582148/wazemtech/relayvo/2255e6ee81-6a34ecb82b53c388e046c720_Client-Image--4--a6f4f5a6d795.avif" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.

@@ -1,0 +1,23 @@
+{
+  "id": "vertora",
+  "name": "VERTORA",
+  "source": "html section/vertora-hero",
+  "title": "Vertora | Design Studio",
+  "viewport": {
+    "width": 800,
+    "height": 1040
+  },
+  "duration": 3.5,
+  "scrollPositions": [
+    0,
+    0,
+    15,
+    48,
+    88,
+    123,
+    143
+  ],
+  "hire": null,
+  "href": null,
+  "errors": []
+}

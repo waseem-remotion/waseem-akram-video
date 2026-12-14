@@ -1,0 +1,17 @@
+{
+  "source": "monivo-app",
+  "section": ".rt-feature-v2",
+  "heading": "The tools you need, connected in one place",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "duration": 3,
+  "bounds": {
+    "viewport": 390,
+    "scrollWidth": 390,
+    "scrollY": 1916,
+    "heroBottom": -1222.25
+  },
+  "errors": []
+}

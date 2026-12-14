@@ -1,0 +1,15 @@
+{
+  "source": "html section/vertora-hero",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "duration": 3,
+  "animationStartMs": 0,
+  "animationCount": 22,
+  "bounds": {
+    "viewport": 1440,
+    "scrollWidth": 1440
+  },
+  "errors": []
+}

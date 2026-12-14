@@ -1,0 +1,11 @@
+▲ Next.js 16.4.1 (Turbopack)
+- Local:         http://localhost:3422
+- Network:       http://192.168.100.14:3422
+✓ Ready in 961ms
+✓ Running next.config.ts took 70ms
+
+ GET / 200 in 704ms (next.js: 245ms, application-code: 460ms)
+ GET / 200 in 232ms (next.js: 3ms, application-code: 228ms)
+[browser] Image with src "https://res.cloudinary.com/dj4rfocct/image/upload/v1792582040/wazemtech/monivo/6-699d67dea112b946d11a9cb2_avelety-home-one-feature-card-icon-one-568687840b5b.svg?w=3840" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "https://res.cloudinary.com/dj4rfocct/image/upload/v1792582043/wazemtech/monivo/-699d67dd9fdcff5b019c3a46_avelety-home-one-feature-card-icon-four-3dfd43de4b39.svg?w=3840" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "https://res.cloudinary.com/dj4rfocct/image/upload/v1792582042/wazemtech/monivo/699d67dd7d67695a6e9cf3af_avelety-home-one-feature-card-icon-three-9a84c9b0c0d4.svg?w=3840" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.

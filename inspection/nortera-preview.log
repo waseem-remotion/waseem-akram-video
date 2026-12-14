@@ -1,0 +1,13 @@
+▲ Next.js 16.4.0 (Turbopack)
+- Local:         http://localhost:3413
+- Network:       http://192.168.100.14:3413
+✓ Ready in 1158ms
+✓ Running next.config.ts took 60ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+ GET / 200 in 898ms (next.js: 261ms, application-code: 636ms)
+ GET / 200 in 292ms (next.js: 3ms, application-code: 289ms)
+ GET / 200 in 511ms (next.js: 5ms, application-code: 507ms)
+⚠ Your version of Next.js is affected by a known security vulnerability. This command is continuing after the upgrade reminder.
+Reference: https://registry.npmjs.org/-/npm/v1/security/advisories/bulk

@@ -1,0 +1,14 @@
+{
+  "source": "html section/vertora-hero",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "duration": 3,
+  "bounds": {
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "title": "Design\nStudio"
+  },
+  "errors": []
+}

@@ -1,0 +1,11 @@
+▲ Next.js 16.4.1 (Turbopack)
+- Local:         http://localhost:3410
+- Network:       http://192.168.100.14:3410
+✓ Ready in 1994ms
+✓ Running next.config.ts took 562ms
+
+ GET / 200 in 554ms (next.js: 221ms, application-code: 333ms)
+ GET / 200 in 127ms (next.js: 2ms, application-code: 125ms)
+ GET / 200 in 170ms (next.js: 3ms, application-code: 167ms)
+[browser] Image with src "https://res.cloudinary.com/dj4rfocct/image/upload/v1792581754/wazemtech/veyra/4efc84db74-6a3b6c8414945682aa663d8d_client-7-41ffbffc50d7.svg?w=3840" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "https://res.cloudinary.com/dj4rfocct/image/upload/v1792581753/wazemtech/veyra/a3b623a3c3f2e8cd23b6fa5_d1743bb7b33bf6b64888f46d6e12c037_client-4-485739339e0c.svg?w=3840" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
